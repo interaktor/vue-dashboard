@@ -1,0 +1,16 @@
+<slide id="closing">
+  <background type="image" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/closing-office-f8178cf90c2c.jpg" fit="cover">
+    <overlay direction="90">
+      <stop offset="0%" color="#0F172AF5"/>
+      <stop offset="60%" color="#0F172AE0"/>
+      <stop offset="100%" color="#0F172AC0"/>
+    </overlay>
+  </background>
+  <shape id="closing-motif" type="rect" x="116" y="124" width="4" height="150" fill="#7DD3C0"/>
+  <text id="closing-copy" x="140" y="120" width="1000" height="300" font="body">
+    <p font="heading" size="44" color="#FFFFFF">目标岗位：前端实习生 · 初级前端开发</p>
+    <p size="22" color="#FFFFFF" space-before="26">以真实项目与可核验的学习记录支撑能力，持续补足算法与工程化。</p>
+    <p font="caption" size="16" color="#E2E8F0" space-before="22">联系方式与简历详见附件 · 2026 年 11 月</p>
+  </text>
+  <text id="closing-page-num" x="1120" y="680" width="100" height="24" font="caption" size="14" color="#E2E8F0" align="right">08</text>
+</slide>

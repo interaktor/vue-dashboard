@@ -1,0 +1,31 @@
+<slide id="project_dashboard">
+  <background color="page-bg"/>
+  <image id="project-dashboard-visual" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/dashboard-ui-mock-db7a92c829e9.jpg" x="748" y="65" width="472" height="590" fit="cover" corner-radius="8"/>
+  <shape id="project-dashboard-motif" type="rect" x="36" y="124" width="4" height="52" fill="indicator-teal"/>
+  <text id="project-dashboard-title" x="60" y="120" width="620" height="60" font="heading" size="40" color="body-text">核心项目：Vue Dashboard</text>
+  <text id="project-dashboard-stack" x="60" y="180" width="640" height="30" font="code" size="18" color="secondary-text">Vue 3 · TypeScript · Vite · Vue Router · Pinia</text>
+
+  <text id="project-dashboard-done-label" x="60" y="226" width="640" height="28" font="body" size="19" color="indicator-teal-text"><strong>已完成（截至 2026-11-24）</strong></text>
+  <text id="project-dashboard-done" x="60" y="258" width="650" height="180" font="body" size="19" color="body-text" line-height="1.5">
+    <ul bullet="—">
+      <li>项目脚手架与路由三页：Home、Todo、Finance</li>
+      <li>TodoList 列表渲染、v-model 双向绑定与新增流程</li>
+      <li>完成状态、收藏状态切换与样式反馈</li>
+      <li>TaskModal 弹窗组件拆分，useTodo 组合式函数抽离逻辑</li>
+    </ul>
+  </text>
+
+  <text id="project-dashboard-plan-label" x="60" y="448" width="640" height="28" font="body" size="19" color="accent-text"><strong>计划完善</strong></text>
+  <text id="project-dashboard-plan" x="60" y="480" width="650" height="90" font="body" size="19" color="body-text" line-height="1.5">
+    <ul bullet="—">
+      <li>记账模块表单校验与 Pinia 数据持久化</li>
+      <li>深色模式切换、组件测试与代码注释补全</li>
+    </ul>
+  </text>
+
+  <text id="project-dashboard-caption" x="60" y="596" width="650" height="60" font="caption" size="15" color="secondary-text">
+    <p>构建结果：npm run build 通过，vue-tsc 类型检查无报错。</p>
+    <p>右侧为界面示意图，项目仍在开发中，功能以实际代码为准。</p>
+  </text>
+  <text id="project-dashboard-page-num" x="1120" y="680" width="100" height="24" font="caption" size="14" color="secondary-text" align="right">04</text>
+</slide>

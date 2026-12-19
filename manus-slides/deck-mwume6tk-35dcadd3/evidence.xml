@@ -1,0 +1,31 @@
+<slide id="evidence">
+  <background color="page-bg"/>
+  <shape id="evidence-motif" type="rect" x="36" y="64" width="4" height="52" fill="indicator-teal"/>
+  <text id="evidence-title" x="60" y="60" width="900" height="60" font="heading" size="40" color="body-text">我如何证明自己的能力</text>
+  <text id="evidence-lead" x="60" y="130" width="900" height="30" font="body" size="19" color="secondary-text">以下均为可核验的学习记录与构建结果，不含计划中的内容。</text>
+
+  <image id="evidence-img-1" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-course-01a404fa053f.jpg" x="60" y="222" width="260" height="260" fit="cover" corner-radius="8"/>
+  <image id="evidence-img-2" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-blog-04f191b204ab.jpg" x="360" y="222" width="260" height="260" fit="cover" corner-radius="8"/>
+  <image id="evidence-img-3" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-build-089810437a27.jpg" x="660" y="222" width="260" height="260" fit="cover" corner-radius="8"/>
+  <image id="evidence-img-4" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-review-39bdf696de8d.jpg" x="960" y="222" width="260" height="260" fit="cover" corner-radius="8"/>
+
+  <text id="evidence-label-1" x="60" y="506" width="260" height="90" font="body">
+    <p size="24" color="primary"><strong>71 / 71</strong></p>
+    <p size="18" color="body-text" space-before="8">Vue 3 课程全部集数完成，含笔记</p>
+  </text>
+  <text id="evidence-label-2" x="360" y="506" width="260" height="90" font="body">
+    <p size="24" color="primary"><strong>30 余篇</strong></p>
+    <p size="18" color="body-text" space-before="8">Hexo 博客前端技术文章，持续更新</p>
+  </text>
+  <text id="evidence-label-3" x="660" y="506" width="260" height="90" font="body">
+    <p size="24" color="primary"><strong>构建通过</strong></p>
+    <p size="18" color="body-text" space-before="8">npm run build 与 vue-tsc 均无报错</p>
+  </text>
+  <text id="evidence-label-4" x="960" y="506" width="260" height="90" font="body">
+    <p size="24" color="primary"><strong>9 种方式</strong></p>
+    <p size="18" color="body-text" space-before="8">组件通信逐一复现并写成笔记</p>
+  </text>
+
+  <text id="evidence-footnote" x="60" y="620" width="1160" height="40" font="caption" size="15" color="secondary-text">注：课程进度、博客篇数与构建结果均为 2026 年 11 月本人实际操作记录，可在本地项目与博客后台核对。</text>
+  <text id="evidence-page-num" x="1120" y="680" width="100" height="24" font="caption" size="14" color="secondary-text" align="right">06</text>
+</slide>

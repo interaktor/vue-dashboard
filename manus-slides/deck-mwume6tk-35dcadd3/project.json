@@ -1,0 +1,183 @@
+{
+  "id": "deck-mwume6tk-35dcadd3",
+  "title": "前端开发工程师求职综合展示",
+  "designType": "deck",
+  "resourceUri": "manus-resource://manus-slides/deck/deck-mwume6tk-35dcadd3",
+  "widgetUri": "manus-widget://manus-slides/studio/deck/deck-mwume6tk-35dcadd3",
+  "versionId": "v-mwumn7wv-9184ca92",
+  "projectDir": "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3",
+  "activeFile": "closing.xml",
+  "files": [
+    {
+      "path": "design.xml",
+      "mimeType": "text/xml",
+      "title": "design.xml",
+      "content": "<design>\n  <size width=\"1280\" height=\"720\"></size>\n  <color name=\"primary\" value=\"#1E3A8A\"/>\n  <color name=\"accent\" value=\"#EA580C\"/>\n  <color name=\"accent-text\" value=\"#C1480A\"/>\n  <color name=\"indicator-teal\" value=\"#498880\"/>\n  <color name=\"indicator-teal-text\" value=\"#417972\"/>\n  <color name=\"body-text\" value=\"#0F172A\"/>\n  <color name=\"secondary-text\" value=\"#475569\"/>\n  <color name=\"page-bg\" value=\"#F4F7F9\"/>\n  <color name=\"card-surface\" value=\"#FFFFFF\"/>\n  <color name=\"divider\" value=\"#CBD5E1\"/>\n  <font name=\"display\" family=\"Noto Sans SC\" size=\"72\"/>\n  <font name=\"heading\" family=\"Noto Sans SC\" size=\"40\"/>\n  <font name=\"body\" family=\"Noto Sans SC\" size=\"22\"/>\n  <font name=\"caption\" family=\"Noto Sans SC\" size=\"15\"/>\n  <font name=\"code\" family=\"JetBrains Mono\" size=\"18\"/>\n</design>"
+    },
+    {
+      "path": "cover.xml",
+      "mimeType": "text/xml",
+      "title": "cover.xml",
+      "content": "<slide id=\"cover\">\n  <background color=\"page-bg\"/>\n  <image id=\"cover-visual\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/cover-code-laptop-9a69ad3f89e8.jpg\" x=\"560\" y=\"0\" width=\"720\" height=\"720\" fit=\"cover\"/>\n  <shape id=\"cover-motif\" type=\"rect\" x=\"36\" y=\"228\" width=\"4\" height=\"212\" fill=\"indicator-teal\"/>\n  <text id=\"cover-copy\" x=\"60\" y=\"228\" width=\"450\" height=\"330\" font=\"body\">\n    <p font=\"heading\" size=\"56\" color=\"primary\">前端开发工程师</p>\n    <p font=\"heading\" size=\"56\" color=\"primary\" space-before=\"4\">求职综合展示</p>\n    <p size=\"22\" color=\"body-text\" space-before=\"30\">Vue 3 方向 · 目标岗位：前端实习生</p>\n    <p font=\"caption\" size=\"16\" color=\"secondary-text\" space-before=\"14\">2026 年 11 月 · 四川泸州</p>\n  </text>\n</slide>"
+    },
+    {
+      "path": "profile.xml",
+      "mimeType": "text/xml",
+      "title": "profile.xml",
+      "content": "<slide id=\"profile\">\n  <background color=\"page-bg\"/>\n  <image id=\"profile-visual\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/profile-study-desk-06c206674e33.jpg\" x=\"800\" y=\"0\" width=\"480\" height=\"720\" fit=\"cover\"/>\n  <shape id=\"profile-motif\" type=\"rect\" x=\"36\" y=\"124\" width=\"4\" height=\"52\" fill=\"indicator-teal\"/>\n  <text id=\"profile-title\" x=\"60\" y=\"120\" width=\"690\" height=\"60\" font=\"heading\" size=\"40\" color=\"body-text\">我是谁：从前端学习到项目实践</text>\n  <shape id=\"profile-card-1\" type=\"rect\" x=\"60\" y=\"210\" width=\"690\" height=\"140\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"profile-num-1\" x=\"84\" y=\"238\" width=\"56\" height=\"40\" font=\"heading\" size=\"26\" color=\"accent-text\">01</text>\n  <text id=\"profile-item-1\" x=\"152\" y=\"224\" width=\"570\" height=\"110\" font=\"body\">\n    <p size=\"26\" color=\"primary\">计算机专业 · 专科大二在读</p>\n    <p size=\"20\" color=\"secondary-text\" space-before=\"10\">2026 年 3 月起系统自学前端，课程学习与项目实践并行推进。</p>\n  </text>\n  <shape id=\"profile-card-2\" type=\"rect\" x=\"60\" y=\"370\" width=\"690\" height=\"140\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"profile-num-2\" x=\"84\" y=\"398\" width=\"56\" height=\"40\" font=\"heading\" size=\"26\" color=\"accent-text\">02</text>\n  <text id=\"profile-item-2\" x=\"152\" y=\"384\" width=\"570\" height=\"110\" font=\"body\">\n    <p size=\"26\" color=\"primary\">学习路径清晰</p>\n    <p size=\"20\" color=\"secondary-text\" space-before=\"10\">HTML、CSS 打基础两个月，再进入 JavaScript 与 Vue 3 全家桶，随后落到项目。</p>\n  </text>\n  <shape id=\"profile-card-3\" type=\"rect\" x=\"60\" y=\"530\" width=\"690\" height=\"140\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"profile-num-3\" x=\"84\" y=\"558\" width=\"56\" height=\"40\" font=\"heading\" size=\"26\" color=\"accent-text\">03</text>\n  <text id=\"profile-item-3\" x=\"152\" y=\"544\" width=\"570\" height=\"110\" font=\"body\">\n    <p size=\"26\" color=\"primary\">求职方向明确</p>\n    <p size=\"20\" color=\"secondary-text\" space-before=\"10\">以就业为目标，从能交付的项目入手，逐步补足算法与工程化能力。</p>\n  </text>\n  <text id=\"profile-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"secondary-text\" align=\"right\">02</text>\n</slide>"
+    },
+    {
+      "path": "skills.xml",
+      "mimeType": "text/xml",
+      "title": "skills.xml",
+      "content": "<slide id=\"skills\">\n  <background color=\"page-bg\"/>\n  <image id=\"skills-visual\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/skills-code-editor-1ca7fec81769.jpg\" x=\"0\" y=\"0\" width=\"180\" height=\"720\" fit=\"cover\"/>\n  <shape id=\"skills-motif\" type=\"rect\" x=\"216\" y=\"64\" width=\"4\" height=\"52\" fill=\"indicator-teal\"/>\n  <text id=\"skills-title\" x=\"240\" y=\"60\" width=\"900\" height=\"60\" font=\"heading\" size=\"40\" color=\"body-text\">技术能力结构</text>\n  <text id=\"skills-lead\" x=\"240\" y=\"122\" width=\"900\" height=\"30\" font=\"body\" size=\"19\" color=\"secondary-text\">按“基础—框架—工程化—表达”四层组织，均为已学习或已动手实践的内容。</text>\n\n  <shape id=\"skills-card-1\" type=\"rect\" x=\"240\" y=\"176\" width=\"470\" height=\"180\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"skills-body-1\" x=\"264\" y=\"196\" width=\"422\" height=\"146\" font=\"body\">\n    <p size=\"24\" color=\"primary\">基础层</p>\n    <p size=\"19\" color=\"body-text\" space-before=\"10\">HTML5 语义化标签与文档结构</p>\n    <p size=\"19\" color=\"body-text\">CSS Flex / Grid 布局与响应式</p>\n    <p size=\"19\" color=\"body-text\">原生 JavaScript：DOM、事件、异步、本地存储</p>\n  </text>\n\n  <shape id=\"skills-card-2\" type=\"rect\" x=\"750\" y=\"176\" width=\"470\" height=\"180\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"skills-body-2\" x=\"774\" y=\"196\" width=\"422\" height=\"146\" font=\"body\">\n    <p size=\"24\" color=\"primary\">框架层</p>\n    <p size=\"19\" color=\"body-text\" space-before=\"10\">Vue 3 组合式 API、ref 与 reactive</p>\n    <p size=\"19\" color=\"body-text\">组件通信九种方式、props 与 emit</p>\n    <p size=\"19\" color=\"body-text\">Vue Router 路由与 Pinia 状态管理</p>\n  </text>\n\n  <shape id=\"skills-card-3\" type=\"rect\" x=\"240\" y=\"386\" width=\"470\" height=\"180\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"skills-body-3\" x=\"264\" y=\"406\" width=\"422\" height=\"146\" font=\"body\">\n    <p size=\"24\" color=\"primary\">工程化</p>\n    <p size=\"19\" color=\"body-text\" space-before=\"10\">Vite 构建、npm 脚本与依赖管理</p>\n    <p size=\"19\" color=\"body-text\">TypeScript 基础类型与接口</p>\n    <p size=\"19\" color=\"body-text\">Git 版本管理、代码格式化与 ESLint</p>\n  </text>\n\n  <shape id=\"skills-card-4\" type=\"rect\" x=\"750\" y=\"386\" width=\"470\" height=\"180\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"skills-body-4\" x=\"774\" y=\"406\" width=\"422\" height=\"146\" font=\"body\">\n    <p size=\"24\" color=\"primary\">记录与表达</p>\n    <p size=\"19\" color=\"body-text\" space-before=\"10\">Hexo 博客累计 30 余篇技术文章</p>\n    <p size=\"19\" color=\"body-text\">组件通信专题整理成文</p>\n    <p size=\"19\" color=\"body-text\">项目复盘与问题记录习惯</p>\n  </text>\n\n  <text id=\"skills-note\" x=\"240\" y=\"596\" width=\"980\" height=\"70\" font=\"body\" size=\"19\" color=\"secondary-text\">\n    <p><strong color=\"indicator-teal-text\">正在加强：</strong>算法与数据结构（面向蓝桥杯 C 组）、TypeScript 类型设计、组件测试基础。以上均为学习中内容，不作为已掌握能力表述。</p>\n  </text>\n  <text id=\"skills-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"secondary-text\" align=\"right\">03</text>\n</slide>"
+    },
+    {
+      "path": "project_dashboard.xml",
+      "mimeType": "text/xml",
+      "title": "project_dashboard.xml",
+      "content": "<slide id=\"project_dashboard\">\n  <background color=\"page-bg\"/>\n  <image id=\"project-dashboard-visual\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/dashboard-ui-mock-db7a92c829e9.jpg\" x=\"748\" y=\"65\" width=\"472\" height=\"590\" fit=\"cover\" corner-radius=\"8\"/>\n  <shape id=\"project-dashboard-motif\" type=\"rect\" x=\"36\" y=\"124\" width=\"4\" height=\"52\" fill=\"indicator-teal\"/>\n  <text id=\"project-dashboard-title\" x=\"60\" y=\"120\" width=\"620\" height=\"60\" font=\"heading\" size=\"40\" color=\"body-text\">核心项目：Vue Dashboard</text>\n  <text id=\"project-dashboard-stack\" x=\"60\" y=\"180\" width=\"640\" height=\"30\" font=\"code\" size=\"18\" color=\"secondary-text\">Vue 3 · TypeScript · Vite · Vue Router · Pinia</text>\n\n  <text id=\"project-dashboard-done-label\" x=\"60\" y=\"226\" width=\"640\" height=\"28\" font=\"body\" size=\"19\" color=\"indicator-teal-text\"><strong>已完成（截至 2026-11-24）</strong></text>\n  <text id=\"project-dashboard-done\" x=\"60\" y=\"258\" width=\"650\" height=\"180\" font=\"body\" size=\"19\" color=\"body-text\" line-height=\"1.5\">\n    <ul bullet=\"—\">\n      <li>项目脚手架与路由三页：Home、Todo、Finance</li>\n      <li>TodoList 列表渲染、v-model 双向绑定与新增流程</li>\n      <li>完成状态、收藏状态切换与样式反馈</li>\n      <li>TaskModal 弹窗组件拆分，useTodo 组合式函数抽离逻辑</li>\n    </ul>\n  </text>\n\n  <text id=\"project-dashboard-plan-label\" x=\"60\" y=\"448\" width=\"640\" height=\"28\" font=\"body\" size=\"19\" color=\"accent-text\"><strong>计划完善</strong></text>\n  <text id=\"project-dashboard-plan\" x=\"60\" y=\"480\" width=\"650\" height=\"90\" font=\"body\" size=\"19\" color=\"body-text\" line-height=\"1.5\">\n    <ul bullet=\"—\">\n      <li>记账模块表单校验与 Pinia 数据持久化</li>\n      <li>深色模式切换、组件测试与代码注释补全</li>\n    </ul>\n  </text>\n\n  <text id=\"project-dashboard-caption\" x=\"60\" y=\"596\" width=\"650\" height=\"60\" font=\"caption\" size=\"15\" color=\"secondary-text\">\n    <p>构建结果：npm run build 通过，vue-tsc 类型检查无报错。</p>\n    <p>右侧为界面示意图，项目仍在开发中，功能以实际代码为准。</p>\n  </text>\n  <text id=\"project-dashboard-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"secondary-text\" align=\"right\">04</text>\n</slide>"
+    },
+    {
+      "path": "project_other.xml",
+      "mimeType": "text/xml",
+      "title": "project_other.xml",
+      "content": "<slide id=\"project_other\">\n  <background color=\"page-bg\"/>\n  <image id=\"project-other-visual\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/other-ui-gallery-a41fb97c38e4.jpg\" x=\"0\" y=\"0\" width=\"720\" height=\"720\" fit=\"cover\"/>\n  <text id=\"project-other-copy\" x=\"780\" y=\"210\" width=\"440\" height=\"454\" font=\"body\" line-height=\"1.4\">\n    <p font=\"heading\" size=\"40\" color=\"body-text\">项目与作品积累</p>\n    <p size=\"18\" color=\"secondary-text\" space-before=\"14\">课程之外的自主实践，按最近一次投入排序。</p>\n    <ul bullet=\"—\">\n      <li space-before=\"18\"><strong>personal-dashboard</strong>：原生 JS 实现待办、记账与本地存储</li>\n      <li space-before=\"12\"><strong>lyrachalet</strong>：Vue 个人网站，路由与组件化练习</li>\n      <li space-before=\"12\"><strong>组件通信练习</strong>：九种方式逐一复现并整理成文</li>\n      <li space-before=\"12\"><strong>interaktor 博客</strong>：30 余篇前端学习记录</li>\n      <li space-before=\"12\"><strong>PSP 引擎移植</strong>：联系原作者并取得授权后尝试</li>\n    </ul>\n  </text>\n  <text id=\"project-other-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"secondary-text\" align=\"right\">05</text>\n</slide>"
+    },
+    {
+      "path": "evidence.xml",
+      "mimeType": "text/xml",
+      "title": "evidence.xml",
+      "content": "<slide id=\"evidence\">\n  <background color=\"page-bg\"/>\n  <shape id=\"evidence-motif\" type=\"rect\" x=\"36\" y=\"64\" width=\"4\" height=\"52\" fill=\"indicator-teal\"/>\n  <text id=\"evidence-title\" x=\"60\" y=\"60\" width=\"900\" height=\"60\" font=\"heading\" size=\"40\" color=\"body-text\">我如何证明自己的能力</text>\n  <text id=\"evidence-lead\" x=\"60\" y=\"130\" width=\"900\" height=\"30\" font=\"body\" size=\"19\" color=\"secondary-text\">以下均为可核验的学习记录与构建结果，不含计划中的内容。</text>\n\n  <image id=\"evidence-img-1\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-course-01a404fa053f.jpg\" x=\"60\" y=\"222\" width=\"260\" height=\"260\" fit=\"cover\" corner-radius=\"8\"/>\n  <image id=\"evidence-img-2\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-blog-04f191b204ab.jpg\" x=\"360\" y=\"222\" width=\"260\" height=\"260\" fit=\"cover\" corner-radius=\"8\"/>\n  <image id=\"evidence-img-3\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-build-089810437a27.jpg\" x=\"660\" y=\"222\" width=\"260\" height=\"260\" fit=\"cover\" corner-radius=\"8\"/>\n  <image id=\"evidence-img-4\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-review-39bdf696de8d.jpg\" x=\"960\" y=\"222\" width=\"260\" height=\"260\" fit=\"cover\" corner-radius=\"8\"/>\n\n  <text id=\"evidence-label-1\" x=\"60\" y=\"506\" width=\"260\" height=\"90\" font=\"body\">\n    <p size=\"24\" color=\"primary\"><strong>71 / 71</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"8\">Vue 3 课程全部集数完成，含笔记</p>\n  </text>\n  <text id=\"evidence-label-2\" x=\"360\" y=\"506\" width=\"260\" height=\"90\" font=\"body\">\n    <p size=\"24\" color=\"primary\"><strong>30 余篇</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"8\">Hexo 博客前端技术文章，持续更新</p>\n  </text>\n  <text id=\"evidence-label-3\" x=\"660\" y=\"506\" width=\"260\" height=\"90\" font=\"body\">\n    <p size=\"24\" color=\"primary\"><strong>构建通过</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"8\">npm run build 与 vue-tsc 均无报错</p>\n  </text>\n  <text id=\"evidence-label-4\" x=\"960\" y=\"506\" width=\"260\" height=\"90\" font=\"body\">\n    <p size=\"24\" color=\"primary\"><strong>9 种方式</strong></p>\n    <p size=\"18\" color=\"body-text\" space-before=\"8\">组件通信逐一复现并写成笔记</p>\n  </text>\n\n  <text id=\"evidence-footnote\" x=\"60\" y=\"620\" width=\"1160\" height=\"40\" font=\"caption\" size=\"15\" color=\"secondary-text\">注：课程进度、博客篇数与构建结果均为 2026 年 11 月本人实际操作记录，可在本地项目与博客后台核对。</text>\n  <text id=\"evidence-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"secondary-text\" align=\"right\">06</text>\n</slide>"
+    },
+    {
+      "path": "plan.xml",
+      "mimeType": "text/xml",
+      "title": "plan.xml",
+      "content": "<slide id=\"plan\">\n  <background color=\"page-bg\"/>\n  <image id=\"plan-visual\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/plan-planner-fba9011f8cc0.jpg\" x=\"0\" y=\"0\" width=\"1280\" height=\"320\" fit=\"cover\"/>\n  <shape id=\"plan-motif\" type=\"rect\" x=\"36\" y=\"356\" width=\"4\" height=\"52\" fill=\"indicator-teal\"/>\n  <text id=\"plan-title\" x=\"60\" y=\"352\" width=\"700\" height=\"56\" font=\"heading\" size=\"40\" color=\"body-text\">到放假前的行动计划</text>\n  <text id=\"plan-lead\" x=\"60\" y=\"408\" width=\"720\" height=\"28\" font=\"body\" size=\"18\" color=\"secondary-text\">时间基准：2026-11-24 至 2027-01-17 前后放假</text>\n\n  <text id=\"plan-steps\" x=\"60\" y=\"452\" width=\"740\" height=\"220\" font=\"body\" line-height=\"1.35\">\n    <p><strong color=\"accent-text\">11 月下旬</strong>　完成 Todo 模块收尾，补齐注释与提交记录</p>\n    <p space-before=\"16\"><strong color=\"accent-text\">12 月上旬</strong>　记账模块表单与 Pinia 持久化</p>\n    <p space-before=\"16\"><strong color=\"accent-text\">12 月下旬</strong>　深色模式、组件拆分优化，写 2 篇复盘</p>\n    <p space-before=\"16\"><strong color=\"accent-text\">01 月上旬</strong>　整理作品集与面试基础，开始投递实习</p>\n  </text>\n\n  <shape id=\"plan-card\" type=\"rect\" x=\"840\" y=\"440\" width=\"380\" height=\"220\" corner-radius=\"8\" fill=\"card-surface\" stroke=\"divider\" stroke-width=\"1\"/>\n  <text id=\"plan-card-text\" x=\"864\" y=\"460\" width=\"332\" height=\"180\" font=\"body\">\n    <p size=\"22\" color=\"primary\">每周固定节奏</p>\n    <p size=\"18\" color=\"body-text\" space-before=\"12\">项目 4 天，算法 2 天，写作 1 天。</p>\n    <p size=\"18\" color=\"body-text\" space-before=\"8\">每天留 1 小时复盘与记录，避免只做不总结。</p>\n  </text>\n  <text id=\"plan-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"secondary-text\" align=\"right\">07</text>\n</slide>"
+    },
+    {
+      "path": "closing.xml",
+      "mimeType": "text/xml",
+      "title": "closing.xml",
+      "content": "<slide id=\"closing\">\n  <background type=\"image\" src=\"/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/closing-office-f8178cf90c2c.jpg\" fit=\"cover\">\n    <overlay direction=\"90\">\n      <stop offset=\"0%\" color=\"#0F172AF5\"/>\n      <stop offset=\"60%\" color=\"#0F172AE0\"/>\n      <stop offset=\"100%\" color=\"#0F172AC0\"/>\n    </overlay>\n  </background>\n  <shape id=\"closing-motif\" type=\"rect\" x=\"116\" y=\"124\" width=\"4\" height=\"150\" fill=\"#7DD3C0\"/>\n  <text id=\"closing-copy\" x=\"140\" y=\"120\" width=\"1000\" height=\"300\" font=\"body\">\n    <p font=\"heading\" size=\"44\" color=\"#FFFFFF\">目标岗位：前端实习生 · 初级前端开发</p>\n    <p size=\"22\" color=\"#FFFFFF\" space-before=\"26\">以真实项目与可核验的学习记录支撑能力，持续补足算法与工程化。</p>\n    <p font=\"caption\" size=\"16\" color=\"#E2E8F0\" space-before=\"22\">联系方式与简历详见附件 · 2026 年 11 月</p>\n  </text>\n  <text id=\"closing-page-num\" x=\"1120\" y=\"680\" width=\"100\" height=\"24\" font=\"caption\" size=\"14\" color=\"#E2E8F0\" align=\"right\">08</text>\n</slide>"
+    }
+  ],
+  "scaffolds": [],
+  "viewState": {
+    "mode": "preview",
+    "zoom": 1,
+    "slide_ids": [
+      "cover",
+      "profile",
+      "skills",
+      "project_dashboard",
+      "project_other",
+      "evidence",
+      "plan",
+      "closing"
+    ],
+    "outline": [
+      {
+        "id": "cover",
+        "title": "前端开发工程师求职综合展示",
+        "summary": "个人求职方向、技术路线和材料日期。[封面，1个标题、1个副标题和1个日期信息]",
+        "state": "edited"
+      },
+      {
+        "id": "profile",
+        "title": "我是谁：从前端学习到项目实践",
+        "summary": "介绍计算机专业专科大二学生身份、2026年3月开始系统学习前端、当前求职方向。[3项信息，每项带一句解释]",
+        "state": "edited"
+      },
+      {
+        "id": "skills",
+        "title": "技术能力结构",
+        "summary": "展示 HTML/CSS/JavaScript、Vue生态、工程工具和正在加强的能力。[4个能力模块，每个带技术列表]",
+        "state": "edited"
+      },
+      {
+        "id": "project_dashboard",
+        "title": "核心项目：Vue Dashboard",
+        "summary": "介绍 Vue Dashboard 的技术栈、截至2026-11-24已完成的TodoList功能和后续计划。[3个区块，每个带说明]",
+        "state": "edited"
+      },
+      {
+        "id": "project_other",
+        "title": "项目与作品积累",
+        "summary": "展示原生JavaScript Dashboard、Vue个人网站、组件通信练习、技术博客和开源移植实践。[5项作品，每项带一句说明]",
+        "state": "edited"
+      },
+      {
+        "id": "evidence",
+        "title": "我如何证明自己的能力",
+        "summary": "展示 Vue课程71/71、30+篇技术博客、课堂代码讲解、npm run build构建通过等可核验事实。[4项证据]",
+        "state": "edited"
+      },
+      {
+        "id": "plan",
+        "title": "到放假前的行动计划",
+        "summary": "围绕2027年1月17日左右放假前，规划完成Dashboard核心功能、整理作品材料、准备求职基础和持续技术记录。[4个阶段目标]",
+        "state": "edited"
+      },
+      {
+        "id": "closing",
+        "title": "求职目标与下一步",
+        "summary": "总结目标岗位为前端实习生、前端助理或初级前端开发，强调项目优先、真实积累和持续改进。[3项总结]",
+        "state": "edited"
+      }
+    ],
+    "generate_mode": "pptx",
+    "isPptxSlides": true,
+    "deck_topic": "client_proposal",
+    "style_request": "整体风格简洁、专业、适合学生求职材料；使用深蓝、蓝色和青绿色为主色，少量橙色强调；不使用夸张营销语气；内容以真实项目和可核验学习成果为主，明确区分已完成与计划中的内容。",
+    "assets": {
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/cover-code-laptop-9a69ad3f89e8.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/9a69ad3f89e88db0d10ad8b81a55413330b46a594cd3b873e517d03995c7cb48.jpg",
+        "sha256": "9a69ad3f89e88db0d10ad8b81a55413330b46a594cd3b873e517d03995c7cb48"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/profile-study-desk-06c206674e33.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/06c206674e3380377cd06d5d5cfb70476b20cd6afb60e682deb175b719bf6b54.jpg",
+        "sha256": "06c206674e3380377cd06d5d5cfb70476b20cd6afb60e682deb175b719bf6b54"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/skills-code-editor-1ca7fec81769.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/1ca7fec81769b13597cafa014cd28fc1b03ade41cce2bc49687aefd2254a60a1.jpg",
+        "sha256": "1ca7fec81769b13597cafa014cd28fc1b03ade41cce2bc49687aefd2254a60a1"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/dashboard-ui-mock-db7a92c829e9.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/db7a92c829e9cef8af9c580c9ea420fa06c5debb919a254b8d3547146f0451d4.jpg",
+        "sha256": "db7a92c829e9cef8af9c580c9ea420fa06c5debb919a254b8d3547146f0451d4"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/other-ui-gallery-a41fb97c38e4.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/a41fb97c38e421769fc20b954db227d31e02851b3b9805a4001144cdd8dfdbfe.jpg",
+        "sha256": "a41fb97c38e421769fc20b954db227d31e02851b3b9805a4001144cdd8dfdbfe"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-course-01a404fa053f.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/01a404fa053f98de8f6074228225051c349f4d2285ea96cc3c2c7e7cd1b1c061.jpg",
+        "sha256": "01a404fa053f98de8f6074228225051c349f4d2285ea96cc3c2c7e7cd1b1c061"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-blog-04f191b204ab.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/04f191b204ab4e3ec6a2efbd5255a6a958af3b8c5da9dd8785f13492a507e483.jpg",
+        "sha256": "04f191b204ab4e3ec6a2efbd5255a6a958af3b8c5da9dd8785f13492a507e483"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-build-089810437a27.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/089810437a275bb838a34fa5435b30dfb35db5871580e3d2b023229794151c71.jpg",
+        "sha256": "089810437a275bb838a34fa5435b30dfb35db5871580e3d2b023229794151c71"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/evidence-review-39bdf696de8d.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/39bdf696de8dfd277b5fc3167eb8c749f14297b41fb7c84833c9531441f429cf.jpg",
+        "sha256": "39bdf696de8dfd277b5fc3167eb8c749f14297b41fb7c84833c9531441f429cf"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/plan-planner-fba9011f8cc0.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/fba9011f8cc0aabeb6b84d92434c14365da92509c6cc65f62f7fa014e4934201.jpg",
+        "sha256": "fba9011f8cc0aabeb6b84d92434c14365da92509c6cc65f62f7fa014e4934201"
+      },
+      "/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/closing-office-f8178cf90c2c.jpg": {
+        "key": "slide-assets/sub_5rJ6yKjYs6_BMLU3aKkxFhnWH-8_7b-Wk21IskG6QXoL14jHeUi_eN7e1dXhM6P8wN3lAhDRl_sl/deck-mwume6tk-35dcadd3/f8178cf90c2c3199f9bd2c94622d9f1887e96ddcc448b6074df150dd359102eb.jpg",
+        "sha256": "f8178cf90c2c3199f9bd2c94622d9f1887e96ddcc448b6074df150dd359102eb"
+      }
+    }
+  },
+  "createdAt": "2026-11-24T11:37:23.721Z",
+  "updatedAt": "2026-11-24T11:44:26.007Z"
+}

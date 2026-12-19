@@ -1,0 +1,22 @@
+<slide id="plan">
+  <background color="page-bg"/>
+  <image id="plan-visual" src="/Users/mac/Desktop/vue-dashboard/manus-slides/deck-mwume6tk-35dcadd3/assets/generated/plan-planner-fba9011f8cc0.jpg" x="0" y="0" width="1280" height="320" fit="cover"/>
+  <shape id="plan-motif" type="rect" x="36" y="356" width="4" height="52" fill="indicator-teal"/>
+  <text id="plan-title" x="60" y="352" width="700" height="56" font="heading" size="40" color="body-text">到放假前的行动计划</text>
+  <text id="plan-lead" x="60" y="408" width="720" height="28" font="body" size="18" color="secondary-text">时间基准：2026-11-24 至 2027-01-17 前后放假</text>
+
+  <text id="plan-steps" x="60" y="452" width="740" height="220" font="body" line-height="1.35">
+    <p><strong color="accent-text">11 月下旬</strong>　完成 Todo 模块收尾，补齐注释与提交记录</p>
+    <p space-before="16"><strong color="accent-text">12 月上旬</strong>　记账模块表单与 Pinia 持久化</p>
+    <p space-before="16"><strong color="accent-text">12 月下旬</strong>　深色模式、组件拆分优化，写 2 篇复盘</p>
+    <p space-before="16"><strong color="accent-text">01 月上旬</strong>　整理作品集与面试基础，开始投递实习</p>
+  </text>
+
+  <shape id="plan-card" type="rect" x="840" y="440" width="380" height="220" corner-radius="8" fill="card-surface" stroke="divider" stroke-width="1"/>
+  <text id="plan-card-text" x="864" y="460" width="332" height="180" font="body">
+    <p size="22" color="primary">每周固定节奏</p>
+    <p size="18" color="body-text" space-before="12">项目 4 天，算法 2 天，写作 1 天。</p>
+    <p size="18" color="body-text" space-before="8">每天留 1 小时复盘与记录，避免只做不总结。</p>
+  </text>
+  <text id="plan-page-num" x="1120" y="680" width="100" height="24" font="caption" size="14" color="secondary-text" align="right">07</text>
+</slide>
